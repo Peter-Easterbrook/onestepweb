@@ -10,7 +10,8 @@
   --backdrop-filter: blur(2.5px);
   --border-radius: 0.4rem;
   --border-radius-circle: 50%;
-  --box-shadow-card: 0 2.8px 2.2px rgba(0, 115, 230, 0.034),
+  --box-shadow-card:
+    0 2.8px 2.2px rgba(0, 115, 230, 0.034),
     0 6.7px 5.3px rgba(0, 115, 230, 0.048),
     0 12.5px 10px rgba(0, 115, 230, 0.06),
     0 22.3px 17.9px rgba(0, 115, 230, 0.072),
@@ -194,6 +195,10 @@ img {
 }
 .logoImgRnd {
   filter: drop-shadow(0 1px 1px rgba(255, 255, 255, 0.5));
+  width: 130px;
+  height: 130px;
+}
+.logoImgRnd-NoShadow {
   width: 130px;
   height: 130px;
 }
